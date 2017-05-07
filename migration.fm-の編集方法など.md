@@ -27,3 +27,11 @@ TBD
 
 # ツール
 - [Audacity](https://osdn.jp/projects/audacity/)
+
+# 配信
+
+- SoundCloudにアップロードする
+- GitHub Pages にコンテンツを追加する
+- Twitterに投稿する
+- Facebookページに投稿する
+- 収録を終えてをmediumに投稿する
